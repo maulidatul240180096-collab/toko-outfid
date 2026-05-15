@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fff0f6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    color: #ff2e6a;
+}
+
+.riwayat-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.order-card {
+    background: white;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(255, 92, 138, 0.15);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-header h3 {
+    margin: 0;
+    color: #ff2e6a;
+}
+
+.status {
+    background: #ff8fab;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 10px;
+    background: #fff0f6;
+}
+
+.order-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.order-total {
+    font-weight: bold;
+    color: #ff2e6a;
+    margin-top: 10px;
+}
+
+.btn-delete {
+    background: #ff2e6a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-delete:hover {
+    background: #e11d48;
+}

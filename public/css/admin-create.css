@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f6, #ffe4ec);
+    margin: 0;
+    padding: 0;
+}
+
+.admin-navbar {
+    background: linear-gradient(135deg, #ff8fab, #ff5c8a);
+    padding: 16px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.admin-navbar h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.admin-navbar a {
+    text-decoration: none;
+    background: white;
+    color: #ff2e6a;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(255, 92, 138, 0.15);
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ff2e6a;
+    font-weight: bold;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #ffc2d1;
+    outline: none;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.form-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-color: #ff5c8a;
+    box-shadow: 0 0 6px rgba(255, 92, 138, 0.2);
+}
+
+.btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff5c8a, #ff2e6a);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}

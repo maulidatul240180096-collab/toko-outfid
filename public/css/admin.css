@@ -1,0 +1,266 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f7fb;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.admin-navbar {
+    background: linear-gradient(135deg, #ff8fab, #ffb3c6);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.admin-navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.admin-card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(255, 105, 135, 0.12);
+}
+
+.admin-card h1 {
+    margin: 10px 0 0;
+    color: #ff2e6a;
+}
+
+.admin-card p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.admin-card a {
+    color: #ff2e6a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-card a:hover {
+    text-decoration: underline;
+}
+
+.produk-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(170px, 1fr));
+    gap: 16px;
+    padding:16px;
+}
+
+.produk-card{
+    background:white;
+    width:180px;
+    border-radius:14px;
+    padding:10px;
+    box-shadow:0 6px 15px rgba(255,105,135,0.12);
+    transition:0.3s;
+}
+
+.produk-card:hover{
+    transform:translateY(-5px);
+}
+
+.produk-card img{
+    width:100%;
+    height:140px;
+    object-fit:contain;
+    border-radius:10px;
+    background:#fff;
+}
+
+.produk-card h3{
+    color:#ff2e6a;
+    margin-top:8px;
+    font-size:13px;
+    height:32px;
+    overflow:hidden;
+}
+
+.produk-card p{
+    font-size:13px;
+    margin:5px 0;
+}
+
+.admin-actions{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.admin-actions a{
+    flex:1;
+}
+
+.admin-actions button{
+    width:100%;
+}
+
+.badge {
+    padding: 5px 10px;
+    background: #ff8fab;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.btn {
+    padding: 8px 12px;
+    background: #ff5c8a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.order-detail {
+    padding: 20px;
+}
+
+.order-box {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(255, 105, 135, 0.12);
+    margin-bottom: 15px;
+}
+
+.order-box h3 {
+    margin: 0 0 10px;
+    color: #ff2e6a;
+}
+
+.order-box p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: #ff8fab;
+    color: white;
+    font-size: 12px;
+}
+
+select.btn {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ffc2d1;
+    margin-right: 10px;
+}
+
+.form-container{
+    display:flex;
+    justify-content:center;
+    padding:30px;
+}
+
+.form-card{
+    width:420px;
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 6px 15px rgba(255,105,135,0.12);
+}
+
+.form-card label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+    font-size:14px;
+    color:#ff2e6a;
+    font-weight:bold;
+}
+
+.form-card input,
+.form-card textarea{
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #ffc2d1;
+    outline:none;
+    font-size:14px;
+}
+
+.form-card textarea{
+    height:100px;
+    resize:none;
+}
+
+.form-card input:focus,
+.form-card textarea:focus{
+    border-color:#ff5c8a;
+}
+
+.form-card button{
+    width:100%;
+    margin-top:15px;
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f3c1d4;
+}
+
+.order-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-info a {
+    font-weight: bold;
+    color: #ff2e6a;
+    text-decoration: none;
+}
+
+.order-price {
+    font-size: 13px;
+    color: #666;
+}
+
+.btn-delete-small {
+    background: #ff2e6a;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.btn-delete-small:hover {
+    background: #e11d48;
+}
+
+.admin-navbar form button {
+    background: #ff2e6a;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.admin-navbar form button:hover {
+    background: #e11d48;
+}
